@@ -1,0 +1,352 @@
+{
+ "settings": {
+  "seed": 20261217,
+  "duration_s": 20.0,
+  "rate_rps": 25.0
+ },
+ "scenarios": [
+  {
+   "scenario": "steady",
+   "system": "direct",
+   "requests": 499,
+   "success": 1.0,
+   "p50_ms": 39.70545499998934,
+   "p95_ms": 127.5425640000094,
+   "p99_ms": 190.99866699991708,
+   "primary_calls": 499,
+   "served_by_secondary": 0,
+   "cost_usd": 2.3952
+  },
+  {
+   "scenario": "steady",
+   "system": "gateway-v0",
+   "requests": 499,
+   "success": 1.0,
+   "p50_ms": 41.80189499993503,
+   "p95_ms": 127.00425000002724,
+   "p99_ms": 192.17254599993794,
+   "primary_calls": 499,
+   "served_by_secondary": 0,
+   "cost_usd": 2.3952
+  },
+  {
+   "scenario": "steady",
+   "system": "gateway-v1",
+   "requests": 499,
+   "success": 1.0,
+   "p50_ms": 43.5537440000644,
+   "p95_ms": 136.89718499995251,
+   "p99_ms": 190.01642499995341,
+   "primary_calls": 499,
+   "served_by_secondary": 0,
+   "cost_usd": 2.3952
+  },
+  {
+   "scenario": "steady",
+   "system": "gateway-v2",
+   "requests": 499,
+   "success": 1.0,
+   "p50_ms": 41.281512999944425,
+   "p95_ms": 125.73965400008547,
+   "p99_ms": 189.92512800002714,
+   "primary_calls": 499,
+   "served_by_secondary": 0,
+   "cost_usd": 2.3952
+  },
+  {
+   "scenario": "outage (primary down 5-15 s)",
+   "system": "direct",
+   "requests": 496,
+   "success": 0.5362903225806451,
+   "p50_ms": 129.31969399994614,
+   "p95_ms": 365.8722239999861,
+   "p99_ms": 369.081028000096,
+   "primary_calls": 963,
+   "served_by_secondary": 0,
+   "cost_usd": 1.2768
+  },
+  {
+   "scenario": "outage (primary down 5-15 s)",
+   "system": "gateway-v0",
+   "requests": 496,
+   "success": 1.0,
+   "p50_ms": 62.1775179999986,
+   "p95_ms": 183.16291299993281,
+   "p99_ms": 285.2899670000397,
+   "primary_calls": 496,
+   "served_by_secondary": 235,
+   "cost_usd": 1.987175
+  },
+  {
+   "scenario": "outage (primary down 5-15 s)",
+   "system": "gateway-v1",
+   "requests": 496,
+   "success": 1.0,
+   "p50_ms": 53.70805300003667,
+   "p95_ms": 171.41728000001422,
+   "p99_ms": 279.3281430000434,
+   "primary_calls": 219,
+   "served_by_secondary": 288,
+   "cost_usd": 1.8983999999999999
+  },
+  {
+   "scenario": "outage (primary down 5-15 s)",
+   "system": "gateway-v2",
+   "requests": 496,
+   "success": 1.0,
+   "p50_ms": 53.50330499993561,
+   "p95_ms": 170.99813499999073,
+   "p99_ms": 278.90969399993537,
+   "primary_calls": 219,
+   "served_by_secondary": 288,
+   "cost_usd": 1.8983999999999999
+  },
+  {
+   "scenario": "brownout (30% 5xx all run)",
+   "system": "direct",
+   "requests": 495,
+   "success": 0.9818181818181818,
+   "p50_ms": 55.6846399999813,
+   "p95_ms": 422.69247500007623,
+   "p99_ms": 572.5436019999961,
+   "primary_calls": 673,
+   "served_by_secondary": 0,
+   "cost_usd": 2.3327999999999998
+  },
+  {
+   "scenario": "brownout (30% 5xx all run)",
+   "system": "gateway-v0",
+   "requests": 495,
+   "success": 1.0,
+   "p50_ms": 56.51343099998485,
+   "p95_ms": 196.12378600004376,
+   "p99_ms": 315.26992100009466,
+   "primary_calls": 495,
+   "served_by_secondary": 147,
+   "cost_usd": 2.129775
+  },
+  {
+   "scenario": "brownout (30% 5xx all run)",
+   "system": "gateway-v1",
+   "requests": 495,
+   "success": 1.0,
+   "p50_ms": 57.816527999989376,
+   "p95_ms": 196.98975500000415,
+   "p99_ms": 299.6204049999278,
+   "primary_calls": 428,
+   "served_by_secondary": 193,
+   "cost_usd": 2.0527249999999997
+  },
+  {
+   "scenario": "brownout (30% 5xx all run)",
+   "system": "gateway-v2",
+   "requests": 495,
+   "success": 1.0,
+   "p50_ms": 56.758531000014045,
+   "p95_ms": 197.14459900001202,
+   "p99_ms": 299.52798299996175,
+   "primary_calls": 428,
+   "served_by_secondary": 193,
+   "cost_usd": 2.0527249999999997
+  },
+  {
+   "scenario": "hangs (15% never answer)",
+   "system": "direct",
+   "requests": 498,
+   "success": 0.9979919678714859,
+   "p50_ms": 49.531473000001824,
+   "p95_ms": 1170.3897849999976,
+   "p99_ms": 2362.0231840000088,
+   "primary_calls": 576,
+   "served_by_secondary": 0,
+   "cost_usd": 2.3855999999999997
+  },
+  {
+   "scenario": "hangs (15% never answer)",
+   "system": "gateway-v0",
+   "requests": 498,
+   "success": 1.0,
+   "p50_ms": 49.8531670000375,
+   "p95_ms": 1075.124131999928,
+   "p99_ms": 1181.8796740000153,
+   "primary_calls": 498,
+   "served_by_secondary": 80,
+   "cost_usd": 2.2563999999999997
+  },
+  {
+   "scenario": "hangs (15% never answer)",
+   "system": "gateway-v1",
+   "requests": 498,
+   "success": 1.0,
+   "p50_ms": 48.707304000004115,
+   "p95_ms": 1082.3791410000467,
+   "p99_ms": 1204.2387870000084,
+   "primary_calls": 498,
+   "served_by_secondary": 84,
+   "cost_usd": 2.2497
+  },
+  {
+   "scenario": "hangs (15% never answer)",
+   "system": "gateway-v2",
+   "requests": 498,
+   "success": 1.0,
+   "p50_ms": 49.918922999950155,
+   "p95_ms": 484.31918599999335,
+   "p99_ms": 603.2301920000691,
+   "primary_calls": 498,
+   "served_by_secondary": 84,
+   "cost_usd": 2.2497
+  },
+  {
+   "scenario": "rate limited (50% 429)",
+   "system": "direct",
+   "requests": 478,
+   "success": 0.8514644351464435,
+   "p50_ms": 150.8331250000765,
+   "p95_ms": 518.0421240000896,
+   "p99_ms": 617.6864959999193,
+   "primary_calls": 855,
+   "served_by_secondary": 0,
+   "cost_usd": 1.9535999999999998
+  },
+  {
+   "scenario": "rate limited (50% 429)",
+   "system": "gateway-v0",
+   "requests": 478,
+   "success": 1.0,
+   "p50_ms": 78.60519899998053,
+   "p95_ms": 224.18059400001766,
+   "p99_ms": 293.9659289999099,
+   "primary_calls": 478,
+   "served_by_secondary": 251,
+   "cost_usd": 1.873975
+  },
+  {
+   "scenario": "rate limited (50% 429)",
+   "system": "gateway-v1",
+   "requests": 478,
+   "success": 1.0,
+   "p50_ms": 73.27593499996965,
+   "p95_ms": 230.4437620000499,
+   "p99_ms": 380.88494699991315,
+   "primary_calls": 299,
+   "served_by_secondary": 338,
+   "cost_usd": 1.72825
+  },
+  {
+   "scenario": "rate limited (50% 429)",
+   "system": "gateway-v2",
+   "requests": 478,
+   "success": 1.0,
+   "p50_ms": 68.50373299994317,
+   "p95_ms": 232.87692700000662,
+   "p99_ms": 346.32836099990527,
+   "primary_calls": 285,
+   "served_by_secondary": 338,
+   "cost_usd": 1.72825
+  },
+  {
+   "scenario": "both down 8-11 s",
+   "system": "direct",
+   "requests": 479,
+   "success": 0.8643006263048016,
+   "p50_ms": 49.03323799999271,
+   "p95_ms": 365.0137120000636,
+   "p99_ms": 415.41115200016066,
+   "primary_calls": 626,
+   "served_by_secondary": 0,
+   "cost_usd": 1.9871999999999999
+  },
+  {
+   "scenario": "both down 8-11 s",
+   "system": "gateway-v0",
+   "requests": 479,
+   "success": 0.8434237995824635,
+   "p50_ms": 43.143203999989055,
+   "p95_ms": 134.66187500011984,
+   "p99_ms": 207.66987999991215,
+   "primary_calls": 479,
+   "served_by_secondary": 0,
+   "cost_usd": 1.9391999999999998
+  },
+  {
+   "scenario": "both down 8-11 s",
+   "system": "gateway-v1",
+   "requests": 479,
+   "success": 0.8308977035490606,
+   "p50_ms": 36.8944620001912,
+   "p95_ms": 121.28209499996956,
+   "p99_ms": 226.02437599994119,
+   "primary_calls": 403,
+   "served_by_secondary": 0,
+   "cost_usd": 1.9103999999999999
+  },
+  {
+   "scenario": "both down 8-11 s",
+   "system": "gateway-v2",
+   "requests": 479,
+   "success": 0.860125260960334,
+   "p50_ms": 48.67240700014008,
+   "p95_ms": 336.759284999971,
+   "p99_ms": 338.1660699999429,
+   "primary_calls": 554,
+   "served_by_secondary": 1,
+   "cost_usd": 1.975925
+  }
+ ],
+ "budget": [
+  {
+   "system": "gateway-v0",
+   "budget": 0.5,
+   "served": 300,
+   "refused_402": 0,
+   "spent": 1.44,
+   "overspend_pct": 188.0
+  },
+  {
+   "system": "gateway-v1",
+   "budget": 0.5,
+   "served": 104,
+   "refused_402": 196,
+   "spent": 0.4992,
+   "overspend_pct": -0.16000000000000458
+  }
+ ],
+ "noisy": [
+  {
+   "limits_on": false,
+   "batch": {
+    "requests": 3730,
+    "ok": 0.8600536193029491,
+    "rate_limited_429": 0,
+    "upstream_fail": 522,
+    "p95_ms": 180.27132699990034
+   },
+   "chat": {
+    "requests": 81,
+    "ok": 0.9012345679012346,
+    "rate_limited_429": 0,
+    "upstream_fail": 8,
+    "p95_ms": 167.37154699990242
+   }
+  },
+  {
+   "limits_on": true,
+   "batch": {
+    "requests": 3730,
+    "ok": 0.4994638069705094,
+    "rate_limited_429": 1742,
+    "upstream_fail": 125,
+    "p95_ms": 153.568641999982
+   },
+   "chat": {
+    "requests": 81,
+    "ok": 0.9382716049382716,
+    "rate_limited_429": 0,
+    "upstream_fail": 5,
+    "p95_ms": 217.24367700016955
+   }
+  }
+ ],
+ "noisy_note": "re-run after burst_seconds fix (bucket = 5 s of rate, was 60 s)"
+}

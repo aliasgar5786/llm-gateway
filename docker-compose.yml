@@ -1,0 +1,16 @@
+services:
+  redis:
+    image: redis:7
+  gateway:
+    build: .
+    ports: ["8080:8080"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      GATEWAY_CONFIG: /app/config/gateway.example.yaml
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    depends_on: [redis]
+  prometheus:
+    image: prom/prometheus
+    ports: ["9090:9090"]
+    volumes: ["./config/prometheus.yml:/etc/prometheus/prometheus.yml"]

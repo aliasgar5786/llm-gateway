@@ -1,0 +1,28 @@
+# Copy and edit. Keys come from environment variables, never from this file.
+providers:
+  - {name: anthropic, kind: anthropic, api_key_env: ANTHROPIC_API_KEY, timeout_s: 30}
+  - {name: openai, kind: openai, api_key_env: OPENAI_API_KEY, timeout_s: 30}
+  - {name: local, kind: ollama, base_url: "http://localhost:11434/v1", timeout_s: 60}
+
+routes:                       # what clients put in "model"; tried in order
+  smart:
+    - {provider: anthropic, model: claude-sonnet-5-5}
+    - {provider: openai, model: gpt-5}
+  fast:
+    - {provider: anthropic, model: claude-haiku-5-5}
+    - {provider: openai, model: gpt-5-mini}
+    - {provider: local, model: llama3.1:8b}
+
+prices:                       # USD per 1M tokens [input, output]. Check current list prices before relying on these.
+  claude-sonnet-5-5: [3.0, 15.0]
+  claude-haiku-5-5: [1.0, 5.0]
+  gpt-5: [1.25, 10.0]
+  gpt-5-mini: [0.25, 2.0]
+  llama3.1:8b: [0.0, 0.0]
+
+teams:
+  - {name: support-bot, key: gw-support-FAKE-KEY, monthly_budget_usd: 500, requests_per_minute: 600, tokens_per_minute: 400000}
+  - {name: analytics, key: gw-analytics-FAKE-KEY, monthly_budget_usd: 50, requests_per_minute: 60, allowed_routes: [fast]}
+
+breaker: {failures_to_open: 5, open_seconds: 30}
+max_attempts: 3
